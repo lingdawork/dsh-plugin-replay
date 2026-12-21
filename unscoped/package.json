@@ -1,13 +1,13 @@
 {
   "name": "dsh-plugin-replay",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "无 scope 安装名：黑匣子会话回放（依赖 @lingda-ai/dsh-plugin-replay）。",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lingda-ai/dsh-plugin-replay.git"
+    "url": "git+https://github.com/lingdawork/dsh-plugin-replay.git"
   },
-  "homepage": "https://github.com/lingda-ai/dsh-plugin-replay#readme",
+  "homepage": "https://github.com/lingdawork/dsh-plugin-replay#readme",
   "keywords": [
     "dsh",
     "dsh-plugin",

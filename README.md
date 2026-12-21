@@ -2,6 +2,8 @@
 > This project authorizes DSH Plugin (https://dsh-plugin.org/) to list this repository and display its plugin information.
 > 分类 / Category：会话与消息（`session`）
 
+> 仓库已迁至 `github.com/lingdawork/dsh-plugin-replay`。npm 包作用域暂仍为 `@lingda-ai/*`（已发布版本可继续安装），迁到 `@lingdawork/*` 后本行会更新。
+
 # 黑匣子 Blackbox · 空港套件
 
 > **空港套件 · Skyport Agent Ops**
@@ -9,7 +11,7 @@
 > 单机五件一次装齐（空港/账本/航油/黑匣子/机库）：`dsh plugin --profile web add @lingda-ai/dsh-plugin-skyport-kit`；塔台与链路单独装。
 > **能力边界**：单机自足；跨机留档看「链路」。
 >
-> 同套件：[账本](https://github.com/lingda-ai/dsh-plugin-ledger) · [航油](https://github.com/lingda-ai/dsh-plugin-quota) · [黑匣子](https://github.com/lingda-ai/dsh-plugin-replay) · [塔台](https://github.com/lingda-ai/dsh-plugin-tower) · [链路](https://github.com/lingda-ai/dsh-plugin-hublink) · [机库](https://github.com/lingda-ai/dsh-plugin-vault) · [空港](https://github.com/lingda-ai/dsh-plugin-skyport)
+> 同套件：[账本](https://github.com/lingdawork/dsh-plugin-ledger) · [航油](https://github.com/lingdawork/dsh-plugin-quota) · [黑匣子](https://github.com/lingdawork/dsh-plugin-replay) · [塔台](https://github.com/lingdawork/dsh-plugin-tower) · [链路](https://github.com/lingdawork/dsh-plugin-hublink) · [机库](https://github.com/lingdawork/dsh-plugin-vault) · [空港](https://github.com/lingdawork/dsh-plugin-skyport)
 >
 > *Suite: cost, budget, replay, watch, audit relay, rollback and one overview pane — one price table, one audit trail. Works standalone on one machine; cross-machine aggregation and central policy require the Hub console (via `hublink`).*
 
@@ -27,11 +29,11 @@
 
 ## 在 DSH Desktop 里长什么样
 
-![黑匣子 · 时间轴](https://cdn.jsdelivr.net/gh/lingda-ai/dsh-plugin-replay@main/docs/assets/panel.png)
+![黑匣子 · 时间轴](https://cdn.jsdelivr.net/gh/lingdawork/dsh-plugin-replay@main/docs/assets/panel.png)
 
-> 真实渲染：2 步的逐步成本，最贵一步 ¥0.0119，仅结构不含内容。实测环境：DeepSeek Harness 0.2.3-alpha.3 的 web profile + 本插件 0.1.x，安装步骤、验证结论与踩坑记录见 [dsh-desktop/docs/verified-install.md](https://github.com/lingda-ai/dsh-desktop/blob/main/docs/verified-install.md)。
+> 真实渲染：2 步的逐步成本，最贵一步 ¥0.0119，仅结构不含内容。实测环境：DeepSeek Harness 0.2.3-alpha.3 的 web profile + 本插件 0.1.x，安装步骤、验证结论与踩坑记录见 [dsh-desktop/docs/verified-install.md](https://github.com/lingdawork/dsh-desktop/blob/main/docs/verified-install.md)。
 
-和它常一起装的是：[账本](https://github.com/lingda-ai/dsh-plugin-ledger)、[空港](https://github.com/lingda-ai/dsh-plugin-skyport)。想一次装齐就直接用元包 [空港套件](https://github.com/lingda-ai/dsh-plugin-skyport-kit)。
+和它常一起装的是：[账本](https://github.com/lingdawork/dsh-plugin-ledger)、[空港](https://github.com/lingdawork/dsh-plugin-skyport)。想一次装齐就直接用元包 [空港套件](https://github.com/lingdawork/dsh-plugin-skyport-kit)。
 
 ## 安装
 
@@ -125,7 +127,7 @@ node scripts/verify-real-host.mjs --profile replay-check   # 真机链路
 ## 装不上？进群
 
 - 微信搜一搜公众号 **「林正深研」**（ID `linzhengview`），关注后回复 **「群」** 拿入群方式（公众号码是静态码，不会过期）
-- 用法问题请开 [Discussions](https://github.com/lingda-ai/dsh-desktop/discussions)，答案能被搜到，不用在群里反复问
+- 用法问题请开 [Discussions](https://github.com/lingdawork/dsh-desktop/discussions)，答案能被搜到，不用在群里反复问
 
 ## 许可
 
